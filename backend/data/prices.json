@@ -2,7 +2,7 @@
   "example_product_1": {
     "site": "example_product_1",
     "url": "https://www.example.com/product/123",
-    "scraped_at": "2026-12-18T02:53:02.785839",
+    "scraped_at": "2026-12-19T02:49:35.540421",
     "success": true,
     "data": {
       "title": null,
@@ -13,7 +13,7 @@
   "example_product_2": {
     "site": "example_product_2",
     "url": "https://www.example.com/product/456",
-    "scraped_at": "2026-12-18T02:53:05.988997",
+    "scraped_at": "2026-12-19T02:49:38.750427",
     "success": true,
     "data": {
       "title": null,
